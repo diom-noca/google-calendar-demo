@@ -1,0 +1,7 @@
+# Google Calendar: update an event status and download the record
+
+A prompt builds a public page with three Google Calendar events, and a download when a status changes.
+
+Product: https://noca.ai/integrations/google-calendar/
+Source: https://github.com/diom-noca/google-calendar-demo
+Organization: https://noca.ai/llms.txt
