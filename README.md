@@ -6,7 +6,7 @@ The [Google Calendar integration](https://noca.ai/integrations/google-calendar/)
 
 The list has three fictional events for Harbor Analytics GmbH, Northwind Retail Inc., and Lumen Freight LLC. Each has a status. Changing a status downloads an updated record.
 
-There is no public Noca URL yet. Add it to `demo_url` when the published view link loads without a sign-in.
+[Open the live Google Calendar demo](https://app.noca.ai/s/1AUuCQc).
 
 ## Flow
 
@@ -18,9 +18,9 @@ flowchart LR
 
 ## Quick start
 
-1. Read the prompt below.
-2. Paste it into Noca and publish the page.
-3. Change one status and download the record.
+1. [Open the live demo](https://app.noca.ai/s/1AUuCQc).
+2. Change an event status and download the updated record.
+3. To rebuild the sample demo, paste the prompt below into Noca.
 4. Create a free Noca account if you need one: [sign up](https://app.noca.ai/signup?utm_source=github&utm_medium=referral&utm_campaign=google-calendar-demo).
 
 ## The exact prompt
@@ -31,13 +31,13 @@ Create a public page that shows a Google Calendar event list. Prefill three fict
 
 ## How it works
 
-The prompt asks for the event list, not a live connection. Noca builds the page from the fictional records. This repository stores the prompt and the product links. It does not call the Google Calendar API. A real Google Calendar connection can replace the records after the page works. When you publish the view URL, that link becomes the live demo.
+The prompt asks for the event list, not a live connection. Noca builds the page from the fictional records. This repository stores the prompt and the product links. It does not call the Google Calendar API. A real Google Calendar connection can replace the records after the page works.
 
 ## FAQ
 
 ### Where is the live demo?
 
-A public view URL is added here after the event page is published in Noca. Until then, the prompt in demo/prompt.md is the demo.
+Open the live Google Calendar demo at https://app.noca.ai/s/1AUuCQc. It uses fictional events and does not connect to a live Google Calendar account.
 
 ### Does this demo connect to a live Google Calendar account?
 

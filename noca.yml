@@ -5,7 +5,7 @@ pages: https://diom-noca.github.io/google-calendar-demo/
 one_liner: A prompt builds a public page with three Google Calendar events, and a download when a status changes.
 product: Google Calendar Integration
 product_url: https://noca.ai/integrations/google-calendar/
-demo_url:
+demo_url: https://app.noca.ai/s/1AUuCQc
 signup_url: https://app.noca.ai/signup
 signup_utm: utm_source=github&utm_medium=referral&utm_campaign=google-calendar-demo
 pages_signup_utm: utm_source=github_pages&utm_medium=referral&utm_campaign=google-calendar-demo
@@ -37,7 +37,7 @@ related:
     url: https://noca.ai/compare/noca-vs-zapier/
 faqs:
   - q: Where is the live demo?
-    a: A public view URL is added here after the event page is published in Noca. Until then, the prompt in demo/prompt.md is the demo.
+    a: Open the live Google Calendar demo at https://app.noca.ai/s/1AUuCQc. It uses fictional events and does not connect to a live Google Calendar account.
   - q: Does this demo connect to a live Google Calendar account?
     a: No. It uses three fictional events so the demo does not need a paid Google Calendar account. Harbor Analytics GmbH, Northwind Retail Inc., and Lumen Freight LLC are not real customers.
   - q: What should happen when a status changes?
